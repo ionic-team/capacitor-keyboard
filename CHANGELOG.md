@@ -1,3 +1,10 @@
+# [9.0.0-next.4](https://github.com/ionic-team/capacitor-keyboard/compare/v9.0.0-next.3...v9.0.0-next.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* **ios:** silence the protocol property synthesis warnings in Keyboard.m ([#83](https://github.com/ionic-team/capacitor-keyboard/issues/83)) ([f28aef4](https://github.com/ionic-team/capacitor-keyboard/commit/f28aef4ed8736865232ed0595412e07d2372e024))
+
 # [9.0.0-next.3](https://github.com/ionic-team/capacitor-keyboard/compare/v9.0.0-next.2...v9.0.0-next.3) (2026-11-20)
 
 
