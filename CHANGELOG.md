@@ -1,9 +1,28 @@
-## [8.0.6](https://github.com/ionic-team/capacitor-keyboard/compare/v8.0.5...v8.0.6) (2026-10-02)
+# [9.0.0-next.3](https://github.com/ionic-team/capacitor-keyboard/compare/v9.0.0-next.2...v9.0.0-next.3) (2026-11-20)
 
 
 ### Bug Fixes
 
-* **ios:** silence the protocol property synthesis warnings in Keyboard.m ([#83](https://github.com/ionic-team/capacitor-keyboard/issues/83)) ([f28aef4](https://github.com/ionic-team/capacitor-keyboard/commit/f28aef4ed8736865232ed0595412e07d2372e024))
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#97](https://github.com/ionic-team/capacitor-keyboard/issues/97)) ([2b7ce97](https://github.com/ionic-team/capacitor-keyboard/commit/2b7ce9773aae47e87b750db7ac7e6b04ad9990b0))
+
+# [9.0.0-next.2](https://github.com/ionic-team/capacitor-keyboard/compare/v9.0.0-next.1...v9.0.0-next.2) (2026-11-06)
+
+
+### Bug Fixes
+
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#93](https://github.com/ionic-team/capacitor-keyboard/issues/93)) ([a3ceeab](https://github.com/ionic-team/capacitor-keyboard/commit/a3ceeab087235c049831e027e8f3c792d1310a99))
+
+# [9.0.0-next.1](https://github.com/ionic-team/capacitor-keyboard/compare/v8.0.5...v9.0.0-next.1) (2026-08-04)
+
+
+### Features
+
+* Bump major version to 9 ([#35](https://github.com/ionic-team/capacitor-keyboard/issues/35)) ([6a92225](https://github.com/ionic-team/capacitor-keyboard/commit/6a92225e40d1f06a174f63e9c2ec02dda1e73f30))
+
+
+### BREAKING CHANGES
+
+* This version includes support for Capacitor 9, which requires a major version bump.
 
 ## [8.0.5](https://github.com/ionic-team/capacitor-keyboard/compare/v8.0.4...v8.0.5) (2026-06-16)
 
