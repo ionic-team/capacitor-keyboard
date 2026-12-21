@@ -1,3 +1,10 @@
+## [8.0.7](https://github.com/ionic-team/capacitor-keyboard/compare/v8.0.6...v8.0.7) (2026-12-21)
+
+
+### Bug Fixes
+
+* new blank 8.x release ([750638b](https://github.com/ionic-team/capacitor-keyboard/commit/750638b712af90a99ced1bdfcb502fca9e52436a))
+
 ## [8.0.6](https://github.com/ionic-team/capacitor-keyboard/compare/v8.0.5...v8.0.6) (2026-10-02)
 
 
