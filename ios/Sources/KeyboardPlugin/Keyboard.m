@@ -84,6 +84,14 @@ double stageManagerOffset;
   return ([[UIDevice currentDevice] userInterfaceIdiom] == UIUserInterfaceIdiomPad);
 }
 
+/// iOS posts keyboard show notifications with a zero-height end frame when no keyboard is shown,
+/// e.g. on every fold change of iPhone Duo after the keyboard was used once. Forwarding them reports
+/// an open keyboard that never gets a matching hide event.
+- (BOOL)isZeroHeightKeyboardFrame:(NSNotification *)notification {
+  CGRect rect = [[notification.userInfo valueForKey:UIKeyboardFrameEndUserInfoKey] CGRectValue];
+  return CGRectGetHeight(rect) <= 0;
+}
+
 - (BOOL)shouldIgnoreResizeForHeight:(double)height {
   if (![self isIPad]) return NO;
   if (height <= 0.0) return NO;
@@ -223,6 +231,10 @@ double stageManagerOffset;
 
 - (void)onKeyboardWillShow:(NSNotification *)notification
 {
+  if ([self isZeroHeightKeyboardFrame:notification]) {
+    return;
+  }
+
   if (hideTimer != nil) {
     [hideTimer invalidate];
   }
@@ -266,6 +278,10 @@ double stageManagerOffset;
 
 - (void)onKeyboardDidShow:(NSNotification *)notification
 {
+  if ([self isZeroHeightKeyboardFrame:notification]) {
+    return;
+  }
+
   CGRect rect = [[notification.userInfo valueForKey:UIKeyboardFrameEndUserInfoKey] CGRectValue];
   double height = rect.size.height;
 
